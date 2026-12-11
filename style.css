@@ -18,7 +18,7 @@ body {
 
 .jogo {
     width: 100%;
-    max-width: 750px;
+    max-width: 850px;
     background: #ffffff;
     color: #172638;
     padding: 40px;
@@ -29,8 +29,32 @@ body {
 
 h1 {
     color: #176b52;
+    margin-bottom: 25px;
+    font-size: 36px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 20px 0;
+}
+
+.capa {
+    display: none;
+    padding: 40px 10px;
+}
+
+.capa.ativo {
+    display: block;
+}
+
+.capa h1 {
+    font-size: 42px;
+}
+
+.capa p {
+    color: #526477;
     margin-bottom: 30px;
-    font-size: 32px;
 }
 
 .passo {
@@ -41,10 +65,13 @@ h1 {
     display: block;
 }
 
-.passo p {
-    font-size: 18px;
-    line-height: 1.6;
-    margin-bottom: 25px;
+img {
+    max-width: 100%;
+    width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 20px;
 }
 
 button {
@@ -64,10 +91,24 @@ button:hover {
     transform: scale(1.04);
 }
 
-.btn-voltar {
-    background: #526477;
+#mensagem-final {
+    color: #176b52;
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: 25px;
 }
 
-.btn-voltar:hover {
-    background: #344456;
+@media (max-width: 600px) {
+    .jogo {
+        padding: 22px;
+    }
+
+    h1, .capa h1 {
+        font-size: 28px;
+    }
+
+    button {
+        width: 100%;
+        margin: 6px 0;
+    }
 }
