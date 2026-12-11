@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Mistério da Cidade Perdida</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="jogo">
+        <h1>O Mistério da Cidade Perdida</h1>
+
+        <div class="passo ativo" id="passo-0">
+            <p>Você encontrou um mapa misterioso que pode levar a uma cidade perdida. Para onde deseja ir?</p>
+            <button class="btn-proximo" data-proximo="1">Rio de Janeiro</button>
+            <button class="btn-proximo" data-proximo="2">Pernambuco</button>
+        </div>
+
+        <div class="passo" id="passo-1">
+            <p>No Rio de Janeiro, você encontra uma trilha escondida na floresta.</p>
+            <button class="btn-proximo" data-proximo="3">Seguir pela trilha</button>
+            <button class="btn-proximo" data-proximo="4">Explorar uma caverna</button>
+            <button class="btn-voltar" data-voltar="0">Voltar</button>
+        </div>
+
+        <div class="passo" id="passo-2">
+            <p>Em Pernambuco, você encontra pistas antigas sobre a cidade perdida.</p>
+            <button class="btn-proximo" data-proximo="5">Investigar as pistas</button>
+            <button class="btn-voltar" data-voltar="0">Voltar</button>
+        </div>
+
+        <div class="passo" id="passo-3">
+            <p>Você encontrou um templo escondido! Sua aventura continua.</p>
+            <button class="btn-voltar" data-voltar="1">Voltar</button>
+        </div>
+
+        <div class="passo" id="passo-4">
+            <p>Dentro da caverna existe um tesouro antigo!</p>
+            <button class="btn-voltar" data-voltar="1">Voltar</button>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <p>As pistas revelaram a localização da cidade perdida!</p>
+            <button class="btn-voltar" data-voltar="2">Voltar</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
